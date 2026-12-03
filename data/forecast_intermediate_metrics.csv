@@ -1,0 +1,15 @@
+evaluation,model,horizon_days,test_rows,rmse_usd,mae_usd,mape_pct,directional_accuracy,out_of_sample_r2,dm_statistic_vs_naive,dm_p_value_vs_naive,coverage_10_90,average_interval_width_pct_of_price,naive_rmse_usd
+one_day_walk_forward,Naive (no change),1,1781,5.777240,3.986251,1.301696,,0.000000,,,,,
+one_day_walk_forward,Drift,1,1781,5.778219,3.981643,1.300479,0.529478,0.001403,-0.502178,0.615604,,,
+one_day_walk_forward,Moving average (20 days),1,1781,14.864614,10.869096,3.455071,0.487928,-4.686329,19.859076,0.000000,,,
+one_day_walk_forward,Simple exponential smoothing,1,1781,5.791639,4.012281,1.307540,0.503650,0.013865,-1.080854,0.279909,,,
+one_day_walk_forward,"ARIMA(2,1,0)",1,1781,5.830469,4.032474,1.315889,0.507019,-0.007488,0.835729,0.403420,,,
+one_day_walk_forward,"ARMA(1,0), own past only",1,1781,5.826244,4.026818,1.312999,0.522179,0.000873,-0.084785,0.932442,,,
+one_day_walk_forward,"ARMAX(1,0), 7 predictors",1,1781,5.806817,4.019029,1.309376,0.526670,0.010705,-0.831122,0.406016,,,
+one_day_walk_forward,Ridge,1,1781,5.868003,4.064561,1.326075,0.506457,-0.016641,1.279637,0.200840,,,
+one_day_walk_forward,Gradient boosting (Notebook 4),1,1781,5.823662,4.023937,1.312689,0.519933,-0.007138,0.733965,0.463067,0.762493,3.766144,
+one_day_walk_forward,"Gradient boosting (Notebook 7, one day)",1,1781,5.875558,4.074151,1.329671,0.516002,-0.025160,1.940994,0.052417,0.774284,3.880135,
+multi_horizon_walk_forward,Gradient boosting (Notebook 7),1,1781,5.875600,,,0.516000,-0.025200,,,0.774300,3.880100,5.777200
+multi_horizon_walk_forward,Gradient boosting (Notebook 7),5,1773,12.790900,,,0.533000,-0.026200,,,0.723100,7.508700,12.612500
+multi_horizon_walk_forward,Gradient boosting (Notebook 7),21,1741,26.355900,,,0.556000,-0.035800,,,0.631800,13.113100,25.449000
+multi_horizon_walk_forward,Gradient boosting (Notebook 7),63,1657,50.789300,,,0.634300,-0.109700,,,0.548600,20.285700,45.438200
